@@ -1,0 +1,54 @@
+{
+  "dataset": "UCI Bank Marketing / bank-full.csv",
+  "model": "DecisionTreeClassifier",
+  "inputs": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "prev_contacted"
+  ],
+  "n_train": 36168,
+  "n_test": 9043,
+  "accuracy": 0.8148,
+  "precision_yes": 0.3362,
+  "recall_yes": 0.5983,
+  "f1_yes": 0.4305,
+  "confusion_matrix": [
+    [
+      6735,
+      1250
+    ],
+    [
+      425,
+      633
+    ]
+  ],
+  "cv_f1_scores": [
+    0.4247,
+    0.4175,
+    0.3902,
+    0.395,
+    0.4389
+  ],
+  "cv_mean_f1": 0.4133,
+  "cv_std": 0.0183,
+  "scikit_learn_version": "1.8.0",
+  "hyperparameters": {
+    "max_depth": 10,
+    "min_samples_leaf": 20,
+    "class_weight": "balanced",
+    "random_state": 42
+  }
+}
